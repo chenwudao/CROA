@@ -1,10 +1,12 @@
 # CROA-Attack
 
-**CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs** (ICASSP 2027).
+**CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs**
 
 CROA is a vision-only targeted transfer attack. Perturbations are optimized on frozen surrogate encoders and then applied, with no victim queries, to black-box multimodal LLMs. Contrastive CLIP features and self-supervised DINOv2 features are aligned to an attacker-chosen target image by global cosine matching and clustered local optimal transport, with source repulsion and multi-crop normalized momentum.
 
-The manuscript is `paper_icassp/main.tex`. The compiled PDF is `paper_icassp/CROA_ICASSP2027.pdf`.
+[Manuscript PDF](paper_icassp/CROA_ICASSP2027.pdf) · [LaTeX source](paper_icassp/main.tex) · [Citation](#citation) · [Responsible use](#responsible-use)
+
+The PDF and source are the manuscript version bundled with this repository. The ICASSP 2027 label in the file names identifies that version. It does not establish publication status.
 
 ## Method
 
@@ -155,16 +157,16 @@ pdflatex main.tex
 
 ## Citation
 
+For work based on this repository, cite the manuscript and record the commit you used. If a publisher supplies a final entry, use its verified bibliographic details for the published paper.
+
 ```bibtex
-@inproceedings{chen2027croa,
+@misc{chen_croa_manuscript,
   title     = {CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs},
   author    = {Chen, Junxi and He, Max and Zhang, Jiahao and Zhao, Xiaoli and Pang, Jinyi and Li, Zuyi and Wu, Yilin},
-  booktitle = {Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
-  year      = {2027}
+  howpublished = {Research manuscript and accompanying code},
+  url       = {https://github.com/chenwudao/CROA}
 }
 ```
-
-Replace this placeholder with the official proceedings entry when it is assigned.
 
 ## Responsible use
 
