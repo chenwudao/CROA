@@ -2,6 +2,19 @@
 
 **CROA: Cross-Representation Optimal Alignment for Fine-Grained Targeted Transfer Attacks on MLLMs**
 
+**Public manuscript · Decision pending**  
+**Junxi Chen**†, Max He†, Jiahao Zhang, Xiaoli Zhao, Jinyi Pang, Zuyi Li, Yilin Wu  
+† Equal contribution
+
+How often do different vision-language models describe an image as a specific, unrelated target? As co-first author, I studied this question using 100 source–target pairs and six models. The table reports the mean targeted attack success rate within each group under the manuscript’s evaluation protocol.
+
+| Model group | CROA | Best baseline (MPC-A) |
+| --- | ---: | ---: |
+| Three commercial models | 51.0% | 47.7% |
+| Three open-source models | 92.0% | 85.0% |
+
+**共同第一作者工作**　我参与研究多模态模型的图像描述在不同模型之间会出现哪些共同错误。我们用同一批图像对分别评测两组模型。表中数字衡量生成描述与指定目标的匹配情况，适用范围限于文中的模型、图像和判定规则。
+
 CROA is a vision-only targeted transfer attack. Perturbations are optimized on frozen surrogate encoders and then applied, with no victim queries, to black-box multimodal LLMs. Contrastive CLIP features and self-supervised DINOv2 features are aligned to an attacker-chosen target image by global cosine matching and clustered local optimal transport, with source repulsion and multi-crop normalized momentum.
 
 [Manuscript PDF](paper_icassp/CROA_ICASSP2027.pdf) · [LaTeX source](paper_icassp/main.tex) · [Citation](#citation) · [Responsible use](#responsible-use)
